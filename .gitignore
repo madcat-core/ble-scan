@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+BLEScan.app/
+*.o
+.DS_Store
